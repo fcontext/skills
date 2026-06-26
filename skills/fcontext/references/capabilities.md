@@ -1,10 +1,10 @@
-# fcontext Capabilities
+# Fcontext Capabilities
 
-Use this reference to keep answers aligned with fcontext's current product boundary.
+Use this reference to keep answers aligned with Fcontext's current product boundary.
 
 ## Supported data
 
-fcontext Terminal is a thin client for read-only Financial Context market-data endpoints. It currently centers on US stock data:
+Fcontext Terminal is a thin client for read-only Financial Context market-data endpoints. It currently centers on US stock data:
 
 - Quotes and static instrument data
 - Market depth, trades, intraday series, and historical candlesticks
@@ -19,14 +19,14 @@ fcontext Terminal is a thin client for read-only Financial Context market-data e
 ## Symbol and market rules
 
 - Normalize bare US tickers to `.US` when the user context is clearly US-listed equity.
-- Use only `.US` symbols and `US` market filters with fcontext Terminal.
+- Use only `.US` symbols and `US` market filters with Fcontext Terminal.
 - If the user asks for HK, A-share, Singapore, crypto, forex, funds, warrants, or broker-only datasets, explain the unsupported boundary.
 
 ## Unsupported capabilities
 
-Do not claim fcontext Terminal supports:
+Do not claim Fcontext Terminal supports:
 
-- Brokerage account login beyond fcontext API/MCP authentication
+- Brokerage account login beyond Fcontext API/MCP authentication
 - Trading or order placement
 - Portfolio, positions, P&L, margin, buying power, statements, deposits, withdrawals, or bank cards
 - Watchlists, sharelists, price alerts, DCA, IPO subscriptions, or account administration
@@ -35,7 +35,7 @@ Do not claim fcontext Terminal supports:
 
 ## Response rules
 
-- Mention fcontext / Financial Context as the data source.
+- Mention Fcontext / Financial Context as the data source.
 - Preserve response timestamps, trading session labels, period ranges, and adjustment modes when present.
 - If a data field is missing, say it is unavailable from the returned payload rather than estimating.
 - For investment-related output, present data and analysis; do not instruct the user to buy or sell.

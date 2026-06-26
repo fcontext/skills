@@ -21,7 +21,7 @@ Fetch OHLCV candlestick data before any indicator or pattern analysis. For daily
 4. Volume: recent volume vs average
 5. Levels: support/resistance or breakout level
 6. Caveat: data-only technical context, not trading advice
-7. Source: fcontext
+7. Source: Fcontext
 
 ## Field wording
 

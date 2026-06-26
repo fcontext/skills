@@ -4,9 +4,9 @@
 
 Install only the runtime path you plan to use.
 
-### Option A — fcontext Terminal
+### Option A — Fcontext Terminal
 
-Install `fcontext` from the fcontext Terminal release or package channel used by your team, then create an API key in fcontext account settings.
+Install `fcontext` from the Fcontext Terminal release or package channel used by your team, then create an API key in Fcontext account settings.
 
 Set one credential:
 
@@ -26,7 +26,7 @@ fcontext check
 
 `FCONTEXT_BASE_URL` can override `https://openapi.fcontext.com` for development.
 
-### Option B — fcontext MCP
+### Option B — Fcontext MCP
 
 Add the remote MCP endpoint in a client that supports remote MCP servers:
 
@@ -38,7 +38,7 @@ The MCP server uses OAuth 2.1. Complete the browser authorization flow and appro
 
 ### Scope Reminder
 
-fcontext Terminal currently exposes read-only US stock market-data endpoints. It accepts `.US` symbols and `US` market filters. It does not expose trading, account, portfolio, watchlist, IPO subscription, or WebSocket subscription features.
+Fcontext Terminal currently exposes read-only US stock market-data endpoints. It accepts `.US` symbols and `US` market filters. It does not expose trading, account, portfolio, watchlist, IPO subscription, or WebSocket subscription features.
 
 ---
 
@@ -152,13 +152,13 @@ Open a new session and try:
 | *"筛选 PE 10-50 且 ROE 大于 5 的美股"* | `fcontext-screeners` |
 | *"AAPL 技术分析"* | `fcontext-technical` |
 
-Each reply should identify fcontext / Financial Context as the data source.
+Each reply should identify Fcontext / Financial Context as the data source.
 
 ---
 
 ## Update Or Reinstall
 
-Because this repository was renamed from a Longbridge skill family to fcontext, stale `longbridge*` skills can compete with new `fcontext*` triggers. Use the reinstall script when upgrading across the rename:
+Because this repository was renamed from a Longbridge skill family to Fcontext, stale `longbridge*` skills can compete with new `fcontext*` triggers. Use the reinstall script when upgrading across the rename:
 
 ```bash
 scripts/update.sh --dry-run
@@ -198,4 +198,4 @@ For manual or fallback removal:
 rm -rf ~/.claude/skills/fcontext ~/.claude/skills/fcontext-* ~/.claude/skills/longbridge ~/.claude/skills/longbridge-*
 ```
 
-Revoke local CLI credentials by deleting the environment variable or rotating the API key in fcontext account settings. Reconnect or remove the MCP server from your MCP client to revoke OAuth access.
+Revoke local CLI credentials by deleting the environment variable or rotating the API key in Fcontext account settings. Reconnect or remove the MCP server from your MCP client to revoke OAuth access.

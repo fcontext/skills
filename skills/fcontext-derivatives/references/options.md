@@ -19,7 +19,7 @@ For an option chain:
 3. Calls and puts separated
 4. Strike, bid, ask, last, volume, open interest, IV, and Greeks when present
 5. Most liquid contracts by volume/open interest
-6. Source: fcontext
+6. Source: Fcontext
 
 ## Field wording
 

@@ -20,10 +20,10 @@ For a fundamental snapshot:
 1. Company and ticker
 2. Business description / exchange / sector if available
 3. Current valuation metrics
-4. Growth/operating metrics returned by fcontext
+4. Growth/operating metrics returned by Fcontext
 5. Consensus and rating summary if requested/available
 6. Ownership or insider activity if requested/available
-7. Source: fcontext
+7. Source: Fcontext
 
 For a comparison:
 

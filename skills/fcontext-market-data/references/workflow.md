@@ -25,7 +25,7 @@ For simple quote answers:
 3. Change and percent change
 4. Volume/turnover if available
 5. Timestamp/session
-6. Source: fcontext
+6. Source: Fcontext
 
 For chart/trend answers:
 

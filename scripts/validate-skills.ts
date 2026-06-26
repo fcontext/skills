@@ -98,7 +98,7 @@ for (const slug of skillSlugs) {
     "Response language",
     "RULE: Response language priority",
     "Data-source policy",
-    "fcontext",
+    "Fcontext",
     "command not found: fcontext",
   ]) {
     if (!text.includes(required)) fail(`${relativeSkillPath}: missing ${required}`)

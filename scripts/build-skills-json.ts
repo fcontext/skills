@@ -142,7 +142,7 @@ const output =
       ? {
           version: "1.0",
           provider: {
-            name: "fcontext",
+            name: "Fcontext",
             repository: "https://github.com/aitaport/skills",
             branch: "main",
             homepage: "https://github.com/aitaport/skills",

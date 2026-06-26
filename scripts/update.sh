@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# update.sh — fully (re)install the fcontext skills into every agent skills
+# update.sh — fully (re)install the Fcontext skills into every agent skills
 # directory, wiping previously-installed `fcontext` / `fcontext-*` entries and
 # legacy `longbridge` / `longbridge-*` entries first.
 #
@@ -15,7 +15,7 @@
 #   scripts/update.sh --target DIR
 #
 # WHY: skill installers refresh matching slugs but do not remove renamed skills.
-# This repo was migrated from Longbridge-branded skills to fcontext-branded
+# This repo was migrated from Longbridge-branded skills to Fcontext-branded
 # skills, so a clean reinstall prevents stale trigger collisions.
 #
 # OPTIONS
@@ -116,7 +116,7 @@ for target in "${TARGETS[@]}"; do
   run mkdir -p "$target"
 
   removed=0
-  for entry in "$target/fcontext" "$target"/fcontext-* "$target/longbridge" "$target"/longbridge-*; do
+  for entry in "$target/Fcontext" "$target"/Fcontext-* "$target/longbridge" "$target"/longbridge-*; do
     if [ -e "$entry" ] || [ -L "$entry" ]; then
       run rm -rf "$entry"
       removed=$((removed + 1))

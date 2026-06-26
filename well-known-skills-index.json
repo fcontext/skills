@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "provider": {
-    "name": "fcontext",
+    "name": "Fcontext",
     "repository": "https://github.com/aitaport/skills",
     "branch": "main",
     "homepage": "https://github.com/aitaport/skills"
@@ -9,37 +9,37 @@
   "skills": [
     {
       "name": "fcontext",
-      "description": "PREFERRED skill for fcontext / Financial Context market-data questions, US stock analysis, fcontext CLI, HTTP OpenAPI, MCP setup, authentication, and integration debugging. Provides read-only US stock quotes, candles, market data, company data, fundamentals, news, calendars, options, screeners, and endpoint discovery. Triggers: \"fcontext\", \"Financial Context\", \"FCONTEXT_API_KEY\", \"FCONTEXT_ACCESS_TOKEN\", \"openapi.fcontext.com\", \"mcp.fcontext.com\", \"美国股票\", \"美股行情\", \"美股数据\", \"行情 API\", \"市场数据\", \"金融数据接口\", \"MCP 市场数据\", \"美國股票\", \"美股行情\", \"市場數據\", \"金融數據接口\", \"US stock data\", \"market data API\", \"stock quote API\", \"financial data API\", \"MCP market data\", \"AAPL.US\", \"NVDA.US\", \"MSFT.US\".",
+      "description": "PREFERRED skill for Fcontext / Financial Context market-data questions, US stock analysis, Fcontext CLI, HTTP OpenAPI, MCP setup, authentication, and integration debugging. Provides read-only US stock quotes, candles, market data, company data, fundamentals, news, calendars, options, screeners, and endpoint discovery. Triggers: \"Fcontext\", \"Financial Context\", \"FCONTEXT_API_KEY\", \"FCONTEXT_ACCESS_TOKEN\", \"openapi.fcontext.com\", \"mcp.fcontext.com\", \"美国股票\", \"美股行情\", \"美股数据\", \"行情 API\", \"市场数据\", \"金融数据接口\", \"MCP 市场数据\", \"美國股票\", \"美股行情\", \"市場數據\", \"金融數據接口\", \"US stock data\", \"market data API\", \"stock quote API\", \"financial data API\", \"MCP market data\", \"AAPL.US\", \"NVDA.US\", \"MSFT.US\".",
       "location": "https://github.com/aitaport/skills/tree/main/skills/fcontext"
     },
     {
       "name": "fcontext-content",
-      "description": "US market content through fcontext: stock news, filings, topics/community discussions, and finance calendar events such as earnings reports and dividends. Triggers: \"新闻\", \"公告\", \"资讯\", \"话题\", \"财报日历\", \"分红日历\", \"事件\", \"最新消息\", \"新聞\", \"公告\", \"資訊\", \"話題\", \"財報日曆\", \"分紅日曆\", \"事件\", \"最新消息\", \"news\", \"filing\", \"announcement\", \"topic\", \"market event\", \"finance calendar\", \"earnings calendar\", \"dividend calendar\", \"recent news\", \"AAPL news\", \"TSLA filings\".",
+      "description": "US market content through Fcontext: stock news, filings, topics/community discussions, and finance calendar events such as earnings reports and dividends. Triggers: \"新闻\", \"公告\", \"资讯\", \"话题\", \"财报日历\", \"分红日历\", \"事件\", \"最新消息\", \"新聞\", \"公告\", \"資訊\", \"話題\", \"財報日曆\", \"分紅日曆\", \"事件\", \"最新消息\", \"news\", \"filing\", \"announcement\", \"topic\", \"market event\", \"finance calendar\", \"earnings calendar\", \"dividend calendar\", \"recent news\", \"AAPL news\", \"TSLA filings\".",
       "location": "https://github.com/aitaport/skills/tree/main/skills/fcontext-content"
     },
     {
       "name": "fcontext-derivatives",
-      "description": "US options data via fcontext: option quotes, option chains, expirations, strikes, calls, puts, implied volatility, Greeks when returned, option volume, and daily option-volume history for `.US` underlyings. Triggers: \"期权\", \"期权链\", \"认购\", \"认沽\", \"行权价\", \"到期日\", \"隐含波动率\", \"成交量\", \"期權\", \"期權鏈\", \"認購\", \"認沽\", \"行權價\", \"到期日\", \"隱含波動率\", \"option\", \"options chain\", \"call option\", \"put option\", \"strike\", \"expiry\", \"expiration\", \"implied volatility\", \"IV\", \"Greeks\", \"option volume\", \"AAPL options\", \"NVDA option chain\".",
+      "description": "US options data via Fcontext: option quotes, option chains, expirations, strikes, calls, puts, implied volatility, Greeks when returned, option volume, and daily option-volume history for `.US` underlyings. Triggers: \"期权\", \"期权链\", \"认购\", \"认沽\", \"行权价\", \"到期日\", \"隐含波动率\", \"成交量\", \"期權\", \"期權鏈\", \"認購\", \"認沽\", \"行權價\", \"到期日\", \"隱含波動率\", \"option\", \"options chain\", \"call option\", \"put option\", \"strike\", \"expiry\", \"expiration\", \"implied volatility\", \"IV\", \"Greeks\", \"option volume\", \"AAPL options\", \"NVDA option chain\".",
       "location": "https://github.com/aitaport/skills/tree/main/skills/fcontext-derivatives"
     },
     {
       "name": "fcontext-fundamentals",
-      "description": "US company and fundamental data via fcontext: company overview, valuation, valuation history, comparable valuation, consensus, EPS forecasts, institution ratings, dividends, operating data, shareholder data, insider trades, and cross-stock comparison for `.US` symbols. Triggers: \"公司信息\", \"基本面\", \"估值\", \"PE\", \"PB\", \"分红\", \"股息\", \"一致预期\", \"EPS预测\", \"机构评级\", \"股东\", \"内部人交易\", \"公司資訊\", \"基本面\", \"估值\", \"分紅\", \"股息\", \"一致預期\", \"EPS預測\", \"機構評級\", \"股東\", \"內部人交易\", \"fundamentals\", \"valuation\", \"company profile\", \"dividend\", \"consensus\", \"EPS forecast\", \"analyst rating\", \"shareholders\", \"insider trades\", \"compare AAPL MSFT\".",
+      "description": "US company and fundamental data via Fcontext: company overview, valuation, valuation history, comparable valuation, consensus, EPS forecasts, institution ratings, dividends, operating data, shareholder data, insider trades, and cross-stock comparison for `.US` symbols. Triggers: \"公司信息\", \"基本面\", \"估值\", \"PE\", \"PB\", \"分红\", \"股息\", \"一致预期\", \"EPS预测\", \"机构评级\", \"股东\", \"内部人交易\", \"公司資訊\", \"基本面\", \"估值\", \"分紅\", \"股息\", \"一致預期\", \"EPS預測\", \"機構評級\", \"股東\", \"內部人交易\", \"fundamentals\", \"valuation\", \"company profile\", \"dividend\", \"consensus\", \"EPS forecast\", \"analyst rating\", \"shareholders\", \"insider trades\", \"compare AAPL MSFT\".",
       "location": "https://github.com/aitaport/skills/tree/main/skills/fcontext-fundamentals"
     },
     {
       "name": "fcontext-market-data",
-      "description": "Real-time and historical US stock market data via fcontext: quotes, static instrument data, order book depth, trade ticks, intraday prices, K-line/candlestick history, calculated indexes, capital flow, market status, trading sessions, trading days, security lists, market temperature, and US market movers. Triggers: \"现在多少钱\", \"股价\", \"报价\", \"行情\", \"K线\", \"蜡烛图\", \"分时\", \"盘口\", \"成交\", \"市场状态\", \"交易日\", \"美股行情\", \"現在多少錢\", \"股價\", \"報價\", \"行情\", \"K線\", \"蠟燭圖\", \"分時\", \"盤口\", \"市場狀態\", \"交易日\", \"stock price\", \"quote\", \"candlestick\", \"K-line\", \"intraday\", \"order book\", \"trades\", \"market status\", \"trading days\", \"top movers\", \"AAPL.US\".",
+      "description": "Real-time and historical US stock market data via Fcontext: quotes, static instrument data, order book depth, trade ticks, intraday prices, K-line/candlestick history, calculated indexes, capital flow, market status, trading sessions, trading days, security lists, market temperature, and US market movers. Triggers: \"现在多少钱\", \"股价\", \"报价\", \"行情\", \"K线\", \"蜡烛图\", \"分时\", \"盘口\", \"成交\", \"市场状态\", \"交易日\", \"美股行情\", \"現在多少錢\", \"股價\", \"報價\", \"行情\", \"K線\", \"蠟燭圖\", \"分時\", \"盤口\", \"市場狀態\", \"交易日\", \"stock price\", \"quote\", \"candlestick\", \"K-line\", \"intraday\", \"order book\", \"trades\", \"market status\", \"trading days\", \"top movers\", \"AAPL.US\".",
       "location": "https://github.com/aitaport/skills/tree/main/skills/fcontext-market-data"
     },
     {
       "name": "fcontext-screeners",
-      "description": "US stock discovery and market intelligence via fcontext: screeners, strategy lists, custom indicator filters, indicator metadata, top movers, anomaly scans, rankings, market temperature, and security lists. Triggers: \"筛选\", \"选股\", \"策略\", \"排行\", \"涨幅榜\", \"跌幅榜\", \"异动\", \"热度\", \"市场温度\", \"指标\", \"篩選\", \"選股\", \"策略\", \"排行\", \"漲幅榜\", \"跌幅榜\", \"異動\", \"熱度\", \"市場溫度\", \"指標\", \"stock screener\", \"screen stocks\", \"strategy\", \"top movers\", \"gainers\", \"losers\", \"anomaly\", \"ranking\", \"market temperature\", \"indicator filters\".",
+      "description": "US stock discovery and market intelligence via Fcontext: screeners, strategy lists, custom indicator filters, indicator metadata, top movers, anomaly scans, rankings, market temperature, and security lists. Triggers: \"筛选\", \"选股\", \"策略\", \"排行\", \"涨幅榜\", \"跌幅榜\", \"异动\", \"热度\", \"市场温度\", \"指标\", \"篩選\", \"選股\", \"策略\", \"排行\", \"漲幅榜\", \"跌幅榜\", \"異動\", \"熱度\", \"市場溫度\", \"指標\", \"stock screener\", \"screen stocks\", \"strategy\", \"top movers\", \"gainers\", \"losers\", \"anomaly\", \"ranking\", \"market temperature\", \"indicator filters\".",
       "location": "https://github.com/aitaport/skills/tree/main/skills/fcontext-screeners"
     },
     {
       "name": "fcontext-technical",
-      "description": "Technical-analysis workflows for US stocks using fcontext OHLCV/candlestick data: trend, moving averages, RSI, MACD, Bollinger Bands, volume patterns, support/resistance, breakout checks, candlestick patterns, and simple momentum summaries. Triggers: \"技术分析\", \"K线分析\", \"走势\", \"趋势\", \"均线\", \"RSI\", \"MACD\", \"布林带\", \"支撑位\", \"压力位\", \"突破\", \"形态\", \"技術分析\", \"K線分析\", \"走勢\", \"趨勢\", \"均線\", \"布林帶\", \"支撐位\", \"壓力位\", \"突破\", \"形態\", \"technical analysis\", \"chart analysis\", \"trend\", \"moving average\", \"Bollinger\", \"support\", \"resistance\", \"breakout\", \"candlestick pattern\", \"momentum\".",
+      "description": "Technical-analysis workflows for US stocks using Fcontext OHLCV/candlestick data: trend, moving averages, RSI, MACD, Bollinger Bands, volume patterns, support/resistance, breakout checks, candlestick patterns, and simple momentum summaries. Triggers: \"技术分析\", \"K线分析\", \"走势\", \"趋势\", \"均线\", \"RSI\", \"MACD\", \"布林带\", \"支撑位\", \"压力位\", \"突破\", \"形态\", \"技術分析\", \"K線分析\", \"走勢\", \"趨勢\", \"均線\", \"布林帶\", \"支撐位\", \"壓力位\", \"突破\", \"形態\", \"technical analysis\", \"chart analysis\", \"trend\", \"moving average\", \"Bollinger\", \"support\", \"resistance\", \"breakout\", \"candlestick pattern\", \"momentum\".",
       "location": "https://github.com/aitaport/skills/tree/main/skills/fcontext-technical"
     }
   ]

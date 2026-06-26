@@ -21,7 +21,7 @@ For ranked lists:
 2. Result count
 3. Table: rank, symbol, name if present, price/change if present, key metrics
 4. Data timestamp if present
-5. Source: fcontext
+5. Source: Fcontext
 
 For custom filters:
 

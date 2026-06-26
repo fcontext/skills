@@ -18,13 +18,13 @@ For news:
 1. Symbol and query scope
 2. 3-7 items sorted newest first
 3. Title, publisher/source if present, timestamp, and one-line relevance
-4. Source: fcontext
+4. Source: Fcontext
 
 For calendar:
 
 1. Date range
 2. Event table: date, symbol, company, event category, details if present
-3. Source: fcontext
+3. Source: Fcontext
 
 ## Field wording
 
@@ -44,6 +44,6 @@ For calendar:
 Use WebSearch only when:
 
 - The user explicitly asks for public web context.
-- fcontext returns no relevant content and the user needs a timely public fact.
+- Fcontext returns no relevant content and the user needs a timely public fact.
 
-Label such content as `WebSearch`, separate from fcontext data.
+Label such content as `WebSearch`, separate from Fcontext data.

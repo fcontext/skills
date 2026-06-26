@@ -1,10 +1,10 @@
-# fcontext Setup
+# Fcontext Setup
 
 Use this reference for installation, authentication, MCP setup, and direct HTTP fallback.
 
 ## CLI authentication
 
-fcontext Terminal accepts either:
+Fcontext Terminal accepts either:
 
 ```bash
 export FCONTEXT_API_KEY="..."
@@ -44,7 +44,7 @@ Remote MCP endpoint:
 https://mcp.fcontext.com/mcp
 ```
 
-The MCP server uses OAuth 2.1. The first connection should open an authorization flow for the user's fcontext account. Tokens must include `market_data`.
+The MCP server uses OAuth 2.1. The first connection should open an authorization flow for the user's Fcontext account. Tokens must include `market_data`.
 
 When using MCP, inspect the available tool list at runtime and choose the tool matching the needed capability. Do not hard-code MCP tool names in user-facing guidance.
 

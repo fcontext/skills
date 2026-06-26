@@ -1,7 +1,7 @@
 {
   "name": "fcontext-skills",
   "interface": {
-    "displayName": "fcontext Skills"
+    "displayName": "Fcontext Skills"
   },
   "plugins": [
     {

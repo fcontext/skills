@@ -4,14 +4,14 @@
   "version": "1.0.0",
   "description": "Agent skills for Financial Context: read-only US stock market data, quotes, charts, options, fundamentals, news, calendars, screeners, and technical-analysis workflows.",
   "author": {
-    "name": "fcontext",
+    "name": "Fcontext",
     "url": "https://fcontext.com"
   },
   "homepage": "https://github.com/aitaport/skills",
   "repository": "https://github.com/aitaport/skills",
   "license": "MIT",
   "keywords": [
-    "fcontext",
+    "Fcontext",
     "financial-context",
     "stocks",
     "quotes",
@@ -24,17 +24,17 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "fcontext",
+    "displayName": "Fcontext",
     "shortDescription": "US stock market-data workflows for Financial Context.",
-    "longDescription": "fcontext bundles 7 read-only skills for US stock quotes, candlestick charts, market state, options, fundamentals, news, filings, finance calendars, screeners, rankings, anomalies, and technical-analysis workflows. It supports Simplified Chinese, Traditional Chinese, and English.",
-    "developerName": "fcontext",
+    "longDescription": "Fcontext bundles 7 read-only skills for US stock quotes, candlestick charts, market state, options, fundamentals, news, filings, finance calendars, screeners, rankings, anomalies, and technical-analysis workflows. It supports Simplified Chinese, Traditional Chinese, and English.",
+    "developerName": "Fcontext",
     "category": "Finance",
     "capabilities": [
       "Read"
     ],
     "websiteURL": "https://fcontext.com",
     "defaultPrompt": [
-      "What's NVDA's price on fcontext?",
+      "What's NVDA's price on Fcontext?",
       "Show me AAPL's last 100 daily candles.",
       "Compare AAPL and MSFT valuation."
     ],
