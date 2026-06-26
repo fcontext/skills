@@ -1,0 +1,42 @@
+{
+  "name": "fcontext-skills",
+  "owner": {
+    "name": "fcontext",
+    "url": "https://github.com/fcontext"
+  },
+  "metadata": {
+    "description": "Agent Skills for fcontext / Financial Context — read-only US stock market data covering quotes, candlesticks, options, fundamentals, news, finance calendars, screeners, and technical-analysis workflows. Trilingual (Simplified Chinese, Traditional Chinese, English).",
+    "version": "1.0.0",
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "fcontext",
+      "source": "./",
+      "description": "fcontext skill family: 7 skills for read-only US stock market-data workflows through the fcontext CLI, HTTP OpenAPI, and remote MCP server.",
+      "version": "1.0.0",
+      "author": {
+        "name": "fcontext",
+        "url": "https://fcontext.com"
+      },
+      "homepage": "https://github.com/aitaport/skills",
+      "repository": "https://github.com/aitaport/skills",
+      "license": "MIT",
+      "keywords": [
+        "fcontext",
+        "financial-context",
+        "stocks",
+        "quotes",
+        "market-data",
+        "options",
+        "fundamentals",
+        "screeners",
+        "us-stocks"
+      ],
+      "category": "finance",
+      "skills": [
+        "./skills/"
+      ]
+    }
+  ]
+}

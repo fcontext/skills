@@ -1,0 +1,20 @@
+{
+  "name": "fcontext-skills",
+  "interface": {
+    "displayName": "fcontext Skills"
+  },
+  "plugins": [
+    {
+      "name": "fcontext",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aitaport/skills.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
