@@ -1,0 +1,44 @@
+{
+  "name": "fcontext",
+  "version": "1.0.1",
+  "description": "Agent skills for Financial Context: read-only US stock market data, quotes, charts, options, fundamentals, news, calendars, screeners, and technical-analysis workflows.",
+  "author": {
+    "name": "Fcontext",
+    "url": "https://fcontext.com"
+  },
+  "homepage": "https://github.com/fcontext/skills",
+  "repository": "https://github.com/fcontext/skills",
+  "license": "MIT",
+  "keywords": [
+    "Fcontext",
+    "financial-context",
+    "stocks",
+    "quotes",
+    "market-data",
+    "options",
+    "fundamentals",
+    "screeners",
+    "us-stocks"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Fcontext",
+    "shortDescription": "US stock market-data workflows for Financial Context.",
+    "longDescription": "Fcontext bundles 7 read-only skills for US stock quotes, candlestick charts, market state, options, fundamentals, news, filings, finance calendars, screeners, rankings, anomalies, and technical-analysis workflows. It supports Simplified Chinese, Traditional Chinese, and English.",
+    "developerName": "Fcontext",
+    "category": "Finance",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://fcontext.com",
+    "defaultPrompt": [
+      "What's NVDA's price on Fcontext?",
+      "Show me AAPL's last 100 daily candles.",
+      "Compare AAPL and MSFT valuation."
+    ],
+    "brandColor": "#FDBA74",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

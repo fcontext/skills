@@ -24,8 +24,6 @@ fcontext auth status
 fcontext check
 ```
 
-`FCONTEXT_BASE_URL` can override `https://openapi.fcontext.com` for development.
-
 ### Option B — Fcontext MCP
 
 Add the remote MCP endpoint in a client that supports remote MCP servers:
@@ -47,27 +45,27 @@ Fcontext Terminal currently exposes read-only US stock market-data endpoints. It
 ### Path A — `npx` / `bun`
 
 ```bash
-npx skills add aitaport/skills -g
-bunx skills add aitaport/skills -g
+npx skills add fcontext/skills -g
+bunx skills add fcontext/skills -g
 ```
 
 Project-local install:
 
 ```bash
-npx skills add aitaport/skills
+npx skills add fcontext/skills
 ```
 
 Install individual skills:
 
 ```bash
-npx skills add aitaport/skills -g --skill fcontext-market-data
-npx skills add aitaport/skills -g --skill fcontext-fundamentals
+npx skills add fcontext/skills -g --skill fcontext-market-data
+npx skills add fcontext/skills -g --skill fcontext-fundamentals
 ```
 
 ### Path B — Codex Plugin Marketplace
 
 ```bash
-codex plugin marketplace add aitaport/skills
+codex plugin marketplace add fcontext/skills
 codex plugin add fcontext@fcontext-skills
 ```
 
@@ -85,7 +83,7 @@ Restart Codex or open a new thread after reinstalling so it reloads the skills.
 Remote repo:
 
 ```text
-/plugin marketplace add aitaport/skills
+/plugin marketplace add fcontext/skills
 /plugin install fcontext@fcontext-skills
 ```
 
@@ -105,7 +103,7 @@ Verify with:
 ### Path D — Manual Symlink
 
 ```bash
-git clone https://github.com/aitaport/skills.git
+git clone https://github.com/fcontext/skills.git
 cd skills
 mkdir -p ~/.claude/skills
 
@@ -170,15 +168,15 @@ The script removes old `longbridge`, `longbridge-*`, `fcontext`, and `fcontext-*
 Remote mode:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aitaport/skills/main/scripts/update.sh | bash
-curl -fsSL https://raw.githubusercontent.com/aitaport/skills/main/scripts/update.sh | bash -s -- --dry-run
+curl -fsSL https://raw.githubusercontent.com/fcontext/skills/main/scripts/update.sh | bash
+curl -fsSL https://raw.githubusercontent.com/fcontext/skills/main/scripts/update.sh | bash -s -- --dry-run
 ```
 
 Environment variables for remote mode:
 
 | Variable | Default |
 |---|---|
-| `FCONTEXT_SKILLS_REPO` | `aitaport/skills` |
+| `FCONTEXT_SKILLS_REPO` | `fcontext/skills` |
 | `FCONTEXT_SKILLS_REF` | `main` |
 
 ---

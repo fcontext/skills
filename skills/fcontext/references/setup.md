@@ -11,7 +11,7 @@ export FCONTEXT_API_KEY="..."
 export FCONTEXT_ACCESS_TOKEN="..."
 ```
 
-Use `FCONTEXT_API_KEY` for server-to-server API-key access. Use `FCONTEXT_ACCESS_TOKEN` only for approved OAuth clients. `FCONTEXT_BASE_URL` may override `https://openapi.fcontext.com` for development.
+Use `FCONTEXT_API_KEY` for server-to-server API-key access. Use `FCONTEXT_ACCESS_TOKEN` only for approved OAuth clients.
 
 Run diagnostics before live requests:
 

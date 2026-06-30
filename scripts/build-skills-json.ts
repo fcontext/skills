@@ -123,19 +123,19 @@ for (const entry of readdirSync(SKILLS_DIR, { withFileTypes: true }).sort((a, b)
 const publicSkills = skills.map((skill) => ({
   name: skill.name,
   description: skill.description,
-  location: `https://github.com/aitaport/skills/tree/main/skills/${skill.slug}`,
+  location: `https://github.com/fcontext/skills/tree/main/skills/${skill.slug}`,
 }))
 
 const output =
   outputFormat === "index"
     ? {
         generated_at: new Date().toISOString().slice(0, 10),
-        source: "aitaport/skills",
+        source: "fcontext/skills",
         skills: skills.map((skill) => ({
           name: skill.name,
           path: `skills/${skill.slug}`,
           description: skill.description,
-          location: `https://github.com/aitaport/skills/tree/main/skills/${skill.slug}`,
+          location: `https://github.com/fcontext/skills/tree/main/skills/${skill.slug}`,
         })),
       }
     : outputFormat === "well-known"
@@ -143,9 +143,9 @@ const output =
           version: "1.0",
           provider: {
             name: "Fcontext",
-            repository: "https://github.com/aitaport/skills",
+            repository: "https://github.com/fcontext/skills",
             branch: "main",
-            homepage: "https://github.com/aitaport/skills",
+            homepage: "https://github.com/fcontext/skills",
           },
           skills: publicSkills,
         }

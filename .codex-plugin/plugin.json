@@ -1,14 +1,14 @@
 {
   "id": "fcontext",
   "name": "fcontext",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Agent skills for Financial Context: read-only US stock market data, quotes, charts, options, fundamentals, news, calendars, screeners, and technical-analysis workflows.",
   "author": {
     "name": "Fcontext",
     "url": "https://fcontext.com"
   },
-  "homepage": "https://github.com/aitaport/skills",
-  "repository": "https://github.com/aitaport/skills",
+  "homepage": "https://github.com/fcontext/skills",
+  "repository": "https://github.com/fcontext/skills",
   "license": "MIT",
   "keywords": [
     "Fcontext",

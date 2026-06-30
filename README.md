@@ -12,17 +12,17 @@ Pick whichever fits your workflow:
 
 ```bash
 # npx — global install
-npx skills add aitaport/skills -g
+npx skills add fcontext/skills -g
 
 # bun
-bunx skills add aitaport/skills -g
+bunx skills add fcontext/skills -g
 
 # Codex plugin marketplace
-codex plugin marketplace add aitaport/skills
+codex plugin marketplace add fcontext/skills
 codex plugin add fcontext@fcontext-skills
 
 # Claude Code plugin marketplace
-/plugin marketplace add aitaport/skills
+/plugin marketplace add fcontext/skills
 /plugin install fcontext@fcontext-skills
 ```
 
@@ -137,9 +137,9 @@ The remote one-liner will use `FCONTEXT_SKILLS_REPO` and `FCONTEXT_SKILLS_REF` i
 - [docs/architecture.md](./docs/architecture.md) — skill routing, language, CLI/MCP fallback, and Fcontext scope
 - [docs/install.md](./docs/install.md) — install paths, verification, troubleshooting
 
-This repo is a Codex and Claude Code plugin. The plugin root is the repository root:
+This repo is a Codex and Claude Code plugin marketplace. The installable plugin root is `plugins/fcontext`:
 
-- [`.codex-plugin/plugin.json`](./.codex-plugin/plugin.json) points Codex at `./skills/`.
+- [`plugins/fcontext/.codex-plugin/plugin.json`](./plugins/fcontext/.codex-plugin/plugin.json) points Codex at the plugin-local `./skills/` mirror.
 - [`.claude-plugin/marketplace.json`](./.claude-plugin/marketplace.json) declares the Claude Code marketplace entry.
 - [`.agents/plugins/marketplace.json`](./.agents/plugins/marketplace.json) exposes the repo-local marketplace as `fcontext-skills`.
 

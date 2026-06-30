@@ -5,7 +5,7 @@
 # legacy `longbridge` / `longbridge-*` entries first.
 #
 # Remote one-liner:
-#   curl -fsSL https://raw.githubusercontent.com/aitaport/skills/main/scripts/update.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/fcontext/skills/main/scripts/update.sh | bash
 #   curl -fsSL .../scripts/update.sh | bash -s -- --dry-run
 #
 # Local checkout:
@@ -25,7 +25,7 @@
 #   -h, --help    Show this help.
 #
 # ENV (remote mode)
-#   FCONTEXT_SKILLS_REPO   GitHub owner/repo   (default: aitaport/skills)
+#   FCONTEXT_SKILLS_REPO   GitHub owner/repo   (default: fcontext/skills)
 #   FCONTEXT_SKILLS_REF    branch or tag       (default: main)
 #
 # DEFAULT TARGETS (only those whose parent dir already exists are used)
@@ -63,7 +63,7 @@ fi
 
 if [ -z "$SKILLS_SRC" ]; then
   command -v git >/dev/null 2>&1 || { echo "error: git is required to fetch skills" >&2; exit 1; }
-  REPO_SLUG="${FCONTEXT_SKILLS_REPO:-aitaport/skills}"
+  REPO_SLUG="${FCONTEXT_SKILLS_REPO:-fcontext/skills}"
   REF="${FCONTEXT_SKILLS_REF:-main}"
   TMP="$(mktemp -d)"
   trap 'rm -rf "$TMP"' EXIT

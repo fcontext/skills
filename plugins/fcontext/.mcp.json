@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fcontext": {
+      "type": "http",
+      "url": "https://mcp.fcontext.com/mcp",
+      "note": "Official Fcontext MCP server. Uses OAuth 2.1 on first connection for read-only market-data workflows."
+    }
+  }
+}

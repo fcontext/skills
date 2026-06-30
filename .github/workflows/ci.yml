@@ -24,6 +24,9 @@ jobs:
       - name: Validate skills
         run: bun run scripts/validate-skills.ts
 
+      - name: Check Codex plugin mirror
+        run: bun run scripts/sync-plugin.ts --check
+
       - name: Build well-known index
         run: bun run scripts/build-skills-json.ts --output /tmp/fcontext-skills.json
 
@@ -32,3 +35,5 @@ jobs:
           node -e 'JSON.parse(require("node:fs").readFileSync("/tmp/fcontext-skills.json", "utf8"))'
           node -e 'JSON.parse(require("node:fs").readFileSync("index.json", "utf8"))'
           node -e 'JSON.parse(require("node:fs").readFileSync("well-known-skills-index.json", "utf8"))'
+          node -e 'JSON.parse(require("node:fs").readFileSync(".agents/plugins/marketplace.json", "utf8"))'
+          node -e 'JSON.parse(require("node:fs").readFileSync("plugins/fcontext/.codex-plugin/plugin.json", "utf8"))'

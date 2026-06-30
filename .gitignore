@@ -35,3 +35,4 @@ build/
 docs/superpowers/
 .deletions/
 .worktrees/
+.tmp-plugin-check/
